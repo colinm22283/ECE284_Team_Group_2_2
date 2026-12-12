@@ -716,10 +716,10 @@ initial begin
     #0.5 clk = 1'b1;  
   end
 
-  $display("Y0 elapsed time: %0d", y0_elapsed);
-  $display("Y1 elapsed time: %0d", y1_elapsed);
-  $display("Y2 elapsed time: %0d", y2_elapsed);
-  $display("Y3 elapsed time: %0d", y3_elapsed);
+  $display("Y0 elapsed cycles: %0d", y0_elapsed);
+  $display("Y1 elapsed cycles: %0d", y1_elapsed);
+  $display("Y2 elapsed cycles: %0d", y2_elapsed);
+  $display("Y3 elapsed cycles: %0d", y3_elapsed);
 
   #10 $finish;
 
