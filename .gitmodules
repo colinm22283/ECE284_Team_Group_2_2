@@ -1,0 +1,7 @@
+[submodule "final_model"]
+	path = final_model
+	url = https://cmcgann.com/githttp/ece284_final_model.git
+[submodule "Part3_Alphas/alpha2/synth"]
+	path = Part3_Alphas/alpha2/synth
+	url = https://cmcgann.com/githttp/ece284_final_synth.git
+	branch = main

@@ -2,6 +2,19 @@
 
 Project Part 2: differential input processing for video frames.
 
+## How dXi is calculated
+
+We calculate delta Xi in the testbench (we precalculate it ahead of time)
+
+We have provided our differential video converter in the file `diff_vid_converter.ipynb`.
+
+## Cycle counts
+
+Y0 elapsed cycles: 22844
+Y1 elapsed cycles: 11982
+Y2 elapsed cycles: 11982
+Y3 elapsed cycles: 11982
+
 ## What goes here
 
 - `verilog/`: the full design, extended from `Part1_Vanilla/hardware`, and a new `core_tb.v` for this part.
@@ -40,3 +53,5 @@ The design must compile with no errors. The hardware Y0 and Y1 to Y3 must match 
 - The pass or cycle counts from your simulation.
 
 Put the accuracy analysis (see `sim/README.md`) in your report in `Part4_docs`.
+
+

@@ -1,0 +1,16 @@
+../src_verilog/core.v
+../core_tb.v
+../src_verilog/corelet.v
+../src_verilog/fifo_depth64.v
+../src_verilog/fifo_mux_2_1.v
+../src_verilog/fifo_mux_8_1.v
+../src_verilog/fifo_mux_16_1.v
+../src_verilog/l0.v
+../src_verilog/mac.v
+../src_verilog/mac_array.v
+../src_verilog/mac_row.v
+../src_verilog/mac_tile.v
+../src_verilog/ofifo.v
+../src_verilog/sfu.v
+../src_verilog/sram.v
+../bw_mult/bw_mult.v

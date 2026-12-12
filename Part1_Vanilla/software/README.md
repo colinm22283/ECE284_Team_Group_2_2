@@ -1,5 +1,7 @@
 # Part1_Vanilla/software
 
+**A note on finding our recovered error: We calculate our final output at the bottom of our python file. Make sure to look for it there**
+
 Project Part 1, Step 1.
 
 ## What goes here
