@@ -1,8 +1,6 @@
-# ECE 284 Final Project: Submission Structure
+# ECE 284 Final Project
 
-Use this structure for your final project. Copy this folder into your team's GitHub repository, named `ECE284_Team_<Teamname>` with your team name, and put your files in each part. You submit by pushing a git tag to that repository (see [Submission](#submission)).
-
-Submissions that do not follow this structure may lose up to **15%**.
+**PLEASE CLONE THIS REPOSITORY WITH `git clone https://github.com/colinm22283/ECE284_Team_Group_2_2.git --recursive`. WE USE SUBMODULES TO GET AROUND GITHUBS FILESIZE LIMITS**
 
 ## Folder layout
 
@@ -18,40 +16,11 @@ ECE284_Team_<Teamname>/
 │   └── sim/                 filelist, stimulus and expected-output files
 ├── Part3_Alphas/            +alpha
 │   ├── alpha1/
-│   │   ├── software/
-│   │   └── hardware/
+│   │   └── hardware/        Our Baugh-Wooley Multiplier and tests.
 │   └── alpha2/
-│       ├── software/
-│       └── hardware/
+│       └── synth/           Our SKY130 synthesis.
 └── Part4_docs/              Report, poster, progress report, FPGA report
 ```
-
-Each folder has a README.md that says what goes in it. You can keep these README files in your repository or replace them with your own notes.
-
-## Which folder holds which part of the project
-
-| Folder | Project description |
-|--------|---------------------|
-| `Part1_Vanilla/software` | Part 1, Step 1: train VGG16 with quantization-aware training |
-| `Part1_Vanilla/hardware` | Part 1, Steps 2 to 4: RTL core, testbench and verification |
-| `Part4_docs` (FPGA report) | Part 1, Step 5: FPGA mapping |
-| `Part3_Alphas` | Part 1, Step 6: +alpha |
-| `Part2_Diff_Processing` | Part 2: differential input processing for video frames |
-| `Part4_docs` | Part 3: report and poster |
-
-## Rules for hardware folders
-
-These apply to `Part1_Vanilla/hardware`, `Part2_Diff_Processing` and every alpha `hardware` folder.
-
-- Each folder must work on its own. Its `verilog/` folder holds every design file it needs, including unchanged ones such as the SRAM models. Do not reference files in another part.
-- `sim/filelist` is named exactly `filelist`, with no `.txt` or other extension. It lists one file per line, as a path relative to `sim/` (for example `../verilog/core.v`). Do not use absolute paths.
-- TAs compile and run from inside `sim/`, for example:
-  ```
-  cd Part1_Vanilla/hardware/sim
-  iveri filelist
-  irun
-  ```
-- Because the simulation runs from `sim/`, the testbench should open text files by name only, for example `$fopen("activation.txt", "r")`.
 
 ## Submission
 
